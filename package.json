@@ -21,9 +21,9 @@
     "@astrojs/rss": "4.0.19",
     "@astrojs/sitemap": "3.7.4",
     "astro": "7.3.5",
-    "pagefind": "1.5.2",
-    "satori": "0.33.5",
-    "sharp": "0.35.5"
+    "pagefind": "1.6.0",
+    "satori": "0.64.1",
+    "sharp": "0.35.6"
   },
   "allowScripts": {
     "esbuild": true
@@ -37,7 +37,7 @@
     "url": "https://github.com/andresilvalab/ai-ops-sec.git"
   },
   "devDependencies": {
-    "wrangler": "4.149.0"
+    "wrangler": "4.169.1"
   },
   "overrides": {
     "fflate": "^0.7.5"
